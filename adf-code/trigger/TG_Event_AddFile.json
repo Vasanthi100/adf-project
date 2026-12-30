@@ -2,7 +2,7 @@
 	"name": "TG_Event_AddFile",
 	"properties": {
 		"annotations": [],
-		"runtimeState": "Stopped",
+		"runtimeState": "Started",
 		"pipelines": [
 			{
 				"pipelineReference": {
